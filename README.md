@@ -1,4 +1,4 @@
-# HDFC Bank – Customer & Branch Analytics (2022–2025)
+# Bank Customer Analytics
 
 This project analyzes customer behavior, transaction patterns, branch performance, and investment trends for HDFC Bank between 2022 and 2025. It demonstrates end-to-end data analytics capability through Python, SQL, and Power BI. The goal is to transform raw banking data into actionable insights for decision-making while showcasing strong analytical skills for portfolio and recruitment purposes.
 
